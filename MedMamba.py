@@ -1,3 +1,29 @@
+"""
+MedMamba: Vision Mamba for Medical Image Classification
+
+Original authors:
+    Yubiao Yue and Zhenzhang Li
+
+Original repository:
+    https://github.com/YubiaoYue/MedMamba
+
+Original source file:
+    https://github.com/YubiaoYue/MedMamba/blob/37630a4db702028bf77b96078c735f8a129ceeb1/MedMamba.py
+
+Reference:
+    Yue, Y., & Li, Z. (2024).
+    MedMamba: Vision Mamba for Medical Image Classification.
+    arXiv preprint arXiv:2403.03849.
+
+Acknowledgement:
+    This implementation is taken from the official MedMamba
+    repository. We gratefully acknowledge the original authors
+    for making their implementation publicly available.
+
+Modifications:
+    Only formatting changes have been made.
+    The original model architecture remains unchanged.
+"""
 import time
 import math
 from functools import partial
