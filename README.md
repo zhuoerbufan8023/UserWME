@@ -25,3 +25,17 @@ python 03train_Map_KAN_VMamba.py
 ```bash
 python 03predict_Map_KAN_VMamba.py
 ```
+## Acknowledgements
+
+Our implementation builds upon the following projects:
+
+- [MedMamba](https://github.com/YubiaoYue/MedMamba)
+  by Yubiao Yue and Zhenzhang Li, for the hybrid
+  convolutional and visual state space architecture.
+
+- [Efficient-KAN](https://github.com/Blealtan/efficient-kan)
+  by Huanqi Cao, for the efficient PyTorch implementation
+  of Kolmogorov-Arnold Networks.
+
+We sincerely thank the original authors for their valuable
+contributions and publicly available implementations.
